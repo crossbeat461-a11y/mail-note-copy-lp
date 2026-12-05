@@ -21,7 +21,7 @@
     <rect x="52" y="114" width="70" height="10" rx="5" fill="#C5D9FF" fill-opacity="0.4"/>
     <rect x="52" y="150" width="102" height="22" rx="11" fill="#061222" fill-opacity="0.35"/>
   </g>
-  <text x="360" y="230" fill="#C5D9FF" font-family="Inter, Noto Sans JP, sans-serif" font-size="28" font-weight="700">K-Tech Studio · Thunderbird Add-on</text>
+  <text x="360" y="230" fill="#C5D9FF" font-family="Inter, Noto Sans JP, sans-serif" font-size="28" font-weight="700">K-Tech Lab · Thunderbird Add-on</text>
   <text x="360" y="320" fill="#ffffff" font-family="Inter, Noto Sans JP, sans-serif" font-size="58" font-weight="800">Mail Note Copy</text>
   <text x="360" y="390" fill="#E7F0FF" font-family="Inter, Noto Sans JP, sans-serif" font-size="30">Thunderbird email ’ Obsidian Markdown</text>
   <text x="360" y="460" fill="#94A3B8" font-family="Inter, Noto Sans JP, sans-serif" font-size="24">Save one message as a note · MIT · Free</text>
